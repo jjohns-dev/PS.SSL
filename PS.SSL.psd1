@@ -27,7 +27,7 @@
     # CompanyName       = 'Unknown'
 
     # Copyright statement for this module
-    Copyright         = '(c) Justin Johns. All rights reserved.'
+    Copyright         = '(c) 2021 Justin Johns. Licensed under the MIT License.'
 
     # Description of the functionality provided by this module
     Description       = 'Module for creating SSL certificate signing requests'
